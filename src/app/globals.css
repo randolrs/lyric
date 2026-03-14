@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-green-900: #0f3d1e;
+  --color-green-800: #1a5c30;
+  --color-green-700: #1e6b3a;
+  --color-green-600: #2d7a47;
+  --color-green-400: #7dd3a0;
+  --color-green-300: #a3e4bc;
+  --color-green-200: #c8f0d4;
+  --color-green-100: #e8f8ed;
+  --color-green-50: #f3fbf6;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
